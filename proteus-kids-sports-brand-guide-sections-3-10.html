@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Proteus Kids Sports — Brand Guide Sections 3–10</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --navy:      #0D1F4E;
+  --teal:      #00C2A8;
+  --green:     #3DD66B;
+  --orange:    #FF8C00;
+  --purple:    #7B3FBE;
+  --yellow:    #FFD600;
+  --white:     #FFFFFF;
+  --offwhite:  #F4F8FF;
+  --light-teal:#E0FAF7;
+  --body-text: #1A2B4A;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--offwhite);
+  color: var(--body-text);
+}
+
+/* ── NAV ── */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy);
+  border-bottom: 3px solid var(--teal);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 24px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.sticky-nav::-webkit-scrollbar { display: none; }
+.nav-brand {
+  font-family: 'Fredoka One', cursive;
+  font-size: 16px;
+  color: var(--white);
+  white-space: nowrap;
+  padding: 14px 20px 14px 0;
+  border-right: 1px solid rgba(255,255,255,.15);
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+.nav-brand span { color: var(--green); }
+.nav-link {
+  display: block;
+  padding: 14px 14px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.6);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -3px;
+  transition: color .2s, border-color .2s;
+}
+.nav-link:hover { color: var(--teal); border-bottom-color: var(--teal); }
+
+/* ── HERO ── */
+.hero {
+  background: var(--navy);
+  padding: 72px 40px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 90% at 5% 50%,  rgba(0,194,168,.2) 0%,  transparent 70%),
+    radial-gradient(ellipse 50% 70% at 95% 20%,  rgba(123,63,190,.22) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 50% 110%, rgba(61,214,107,.14) 0%, transparent 70%);
+}
+.hero-eyebrow {
+  font-size: 11px; font-weight: 900; letter-spacing: 3.5px;
+  text-transform: uppercase; color: var(--teal);
+  margin-bottom: 12px; position: relative;
+}
+.hero-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: clamp(36px, 6vw, 68px);
+  color: var(--white); line-height: 1.05;
+  position: relative;
+}
+.hero-title .hi { color: var(--green); }
+.hero-subtitle {
+  margin-top: 14px; font-size: 15px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--yellow); position: relative;
+}
+.hero-pills {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 10px; margin-top: 28px; position: relative;
+}
+.hero-pill {
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 30px;
+  padding: 6px 18px;
+  font-size: 12px; font-weight: 800;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: var(--white);
+}
+.hero-pill.t { border-color: var(--teal);   color: var(--teal);   background: rgba(0,194,168,.12); }
+.hero-pill.g { border-color: var(--green);  color: var(--green);  background: rgba(61,214,107,.12); }
+.hero-pill.o { border-color: var(--orange); color: var(--orange); background: rgba(255,140,0,.12); }
+.hero-pill.p { border-color: var(--purple); color: var(--purple); background: rgba(123,63,190,.12); }
+.hero-pill.y { border-color: var(--yellow); color: var(--yellow); background: rgba(255,214,0,.12); }
+
+/* ── LAYOUT ── */
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 32px 100px;
+}
+
+/* ── SECTION BLOCK ── */
+.section-block {
+  padding: 72px 0 0;
+}
+.section-header {
+  display: flex; align-items: flex-start; gap: 20px;
+  margin-bottom: 40px;
+}
+.section-num {
+  font-family: 'Fredoka One', cursive;
+  font-size: 64px; line-height: 1;
+  color: var(--teal); opacity: .18;
+  flex-shrink: 0;
+  margin-top: -8px;
+}
+.section-meta {}
+.section-eyebrow {
+  font-size: 10px; font-weight: 900; letter-spacing: 3.5px;
+  text-transform: uppercase; color: var(--teal);
+  margin-bottom: 6px;
+}
+.section-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: clamp(26px, 4vw, 38px);
+  color: var(--navy); line-height: 1.1;
+  margin-bottom: 10px;
+}
+.section-lead {
+  font-size: 16px; line-height: 1.75;
+  color: var(--body-text); max-width: 680px;
+}
+.section-lead strong { color: var(--navy); font-weight: 900; }
+
+.divider {
+  border: none; height: 2px; margin: 0 0 0;
+  background: linear-gradient(90deg, var(--teal), var(--green) 50%, transparent);
+  border-radius: 2px; opacity: .25;
+}
+
+/* ═══════════════════════ §3 TYPOGRAPHY & COLOR ═══════════════════════ */
+
+.type-block {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 36px 32px;
+  box-shadow: 0 4px 28px rgba(13,31,78,.07);
+  margin-bottom: 28px;
+}
+.type-block-title {
+  font-size: 10px; font-weight: 900; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--teal);
+  margin-bottom: 20px;
+}
+.font-demo {
+  display: flex; gap: 32px; flex-wrap: wrap;
+}
+.font-card {
+  flex: 1; min-width: 240px;
+  border-radius: 14px; padding: 24px;
+  background: var(--offwhite);
+}
+.font-sample-fredoka {
+  font-family: 'Fredoka One', cursive;
+  font-size: 36px; color: var(--navy);
+  line-height: 1.1; margin-bottom: 8px;
+}
+.font-sample-nunito {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700; font-size: 18px;
+  color: var(--body-text); line-height: 1.5;
+  margin-bottom: 8px;
+}
+.font-meta {
+  font-size: 12px; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 1.5px;
+  color: var(--teal); margin-bottom: 6px;
+}
+.font-rules {
+  font-size: 13px; color: #5a6a8a; line-height: 1.6;
+}
+.font-rules li { margin-left: 16px; margin-bottom: 4px; }
+
+/* Type scale */
+.type-scale-row {
+  display: flex; align-items: baseline; gap: 20px;
+  padding: 12px 0; border-bottom: 1px solid #eef0f6;
+}
+.type-scale-row:last-child { border-bottom: none; }
+.ts-label { font-size: 11px; font-weight: 800; color: #8896b3; width: 90px; flex-shrink: 0; }
+.ts-sample { color: var(--navy); }
+
+/* Color palette */
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.swatch {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(13,31,78,.1);
+}
+.swatch-color {
+  height: 80px;
+}
+.swatch-info {
+  background: var(--white);
+  padding: 12px 14px;
+}
+.swatch-name {
+  font-size: 13px; font-weight: 900;
+  color: var(--navy); margin-bottom: 4px;
+}
+.swatch-codes {
+  font-size: 11px; color: #6b7a99; line-height: 1.6;
+}
+.swatch-role {
+  font-size: 10px; font-weight: 800; letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 4px; color: var(--teal);
+}
+
+/* Gradient showcase */
+.grad-row {
+  display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 28px;
+}
+.grad-card {
+  flex: 1; min-width: 180px;
+  border-radius: 16px;
+  height: 90px;
+  display: flex; align-items: flex-end;
+  padding: 14px 18px;
+  font-size: 12px; font-weight: 800;
+  color: var(--white); letter-spacing: .5px;
+}
+
+/* Background patterns info */
+.bg-patterns {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+}
+@media(max-width:600px){.bg-patterns{grid-template-columns:1fr;}}
+.bg-pat-card {
+  border-radius: 14px; padding: 20px 22px;
+  background: var(--offwhite);
+  border-left: 4px solid var(--teal);
+}
+.bg-pat-card:nth-child(2){border-left-color:var(--green);}
+.bg-pat-card:nth-child(3){border-left-color:var(--orange);}
+.bg-pat-card:nth-child(4){border-left-color:var(--purple);}
+.bg-pat-title { font-family:'Fredoka One',cursive; font-size:17px; color:var(--navy); margin-bottom:6px; }
+.bg-pat-desc { font-size:13px; line-height:1.65; color:#5a6a8a; }
+
+/* ═══════════════════════ §4 CERTIFICATES ═══════════════════════ */
+
+.cert-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px; margin-bottom: 28px;
+}
+.cert-card {
+  border-radius: 18px; overflow: hidden;
+  box-shadow: 0 6px 32px rgba(13,31,78,.1);
+}
+.cert-header {
+  padding: 22px 24px 18px;
+  display: flex; align-items: center; gap: 14px;
+}
+.cert-icon { font-size: 36px; }
+.cert-type {
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px; color: var(--white);
+  line-height: 1.1;
+}
+.cert-sub { font-size: 12px; font-weight: 800; letter-spacing: 1px;
+  text-transform: uppercase; color: rgba(255,255,255,.75); }
+.cert-body {
+  background: var(--white); padding: 20px 24px;
+}
+.cert-fields {
+  display: flex; flex-direction: column; gap: 8px;
+}
+.cert-field {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px;
+}
+.cert-field-icon { font-size: 14px; }
+.cert-field-label { font-weight: 800; color: var(--navy); min-width: 110px; }
+.cert-field-val { color: #6b7a99; font-style: italic; }
+.cert-notes {
+  margin-top: 14px; padding-top: 14px;
+  border-top: 1px dashed #dde3f0;
+  font-size: 12px; color: #8896b3; line-height: 1.6;
+}
+
+/* Certificate guidelines */
+.guideline-row {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  margin-bottom: 28px;
+}
+@media(max-width:600px){.guideline-row{grid-template-columns:1fr;}}
+.gl-card {
+  border-radius: 14px; padding: 20px 22px;
+  background: var(--white);
+  box-shadow: 0 3px 16px rgba(13,31,78,.06);
+}
+.gl-card.do { border-top: 4px solid var(--green); }
+.gl-card.dont { border-top: 4px solid var(--orange); }
+.gl-badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 900; letter-spacing: 2px;
+  text-transform: uppercase; margin-bottom: 10px;
+  padding: 3px 10px; border-radius: 20px;
+}
+.gl-card.do .gl-badge { background: rgba(61,214,107,.12); color: #1a7a3d; }
+.gl-card.dont .gl-badge { background: rgba(255,140,0,.12); color: #b35a00; }
+.gl-list { list-style: none; }
+.gl-list li {
+  font-size: 13px; line-height: 1.6; color: var(--body-text);
+  padding: 5px 0; border-bottom: 1px solid #f0f3fa;
+  display: flex; gap: 8px;
+}
+.gl-list li:last-child { border-bottom: none; }
+
+/* ═══════════════════════ §5 STICKERS ═══════════════════════ */
+
+.sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+.sticker-card {
+  border-radius: 20px; padding: 22px 16px;
+  background: var(--white);
+  box-shadow: 0 4px 20px rgba(13,31,78,.08);
+  text-align: center;
+  transition: transform .2s, box-shadow .2s;
+}
+.sticker-card:hover { transform: translateY(-5px) rotate(-1deg); box-shadow: 0 12px 36px rgba(13,31,78,.14); }
+.sticker-emoji { font-size: 44px; margin-bottom: 10px; display: block; }
+.sticker-name {
+  font-family: 'Fredoka One', cursive;
+  font-size: 15px; color: var(--navy); margin-bottom: 4px;
+}
+.sticker-sport {
+  font-size: 10px; font-weight: 900; letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 3px 10px; border-radius: 20px;
+  display: inline-block; margin-top: 4px;
+}
+
+.badge-grid {
+  display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px;
+}
+.badge-item {
+  border-radius: 50px; padding: 10px 22px;
+  font-family: 'Fredoka One', cursive;
+  font-size: 16px; color: var(--white);
+  display: flex; align-items: center; gap: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.15);
+}
+
+.sticker-strategy {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px; margin-bottom: 28px;
+}
+.strategy-card {
+  border-radius: 16px; padding: 22px 20px;
+  background: var(--white);
+  box-shadow: 0 3px 16px rgba(13,31,78,.06);
+  border-bottom: 4px solid var(--teal);
+}
+.strategy-card:nth-child(2){border-bottom-color:var(--orange);}
+.strategy-card:nth-child(3){border-bottom-color:var(--purple);}
+.strategy-card:nth-child(4){border-bottom-color:var(--green);}
+.strategy-icon { font-size: 28px; margin-bottom: 8px; }
+.strategy-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 17px; color: var(--navy); margin-bottom: 6px;
+}
+.strategy-desc { font-size: 13px; line-height: 1.6; color: #5a6a8a; }
+
+/* ═══════════════════════ §6 MERCH ═══════════════════════ */
+
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px; margin-bottom: 28px;
+}
+.merch-card {
+  border-radius: 18px; overflow: hidden;
+  box-shadow: 0 4px 22px rgba(13,31,78,.08);
+  background: var(--white);
+}
+.merch-img {
+  height: 100px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 52px;
+}
+.merch-info { padding: 16px 18px; }
+.merch-name {
+  font-family: 'Fredoka One', cursive;
+  font-size: 17px; color: var(--navy); margin-bottom: 4px;
+}
+.merch-desc { font-size: 12px; color: #6b7a99; line-height: 1.55; }
+.merch-tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 5px; }
+.merch-tag {
+  font-size: 10px; font-weight: 800;
+  letter-spacing: .5px; text-transform: uppercase;
+  background: var(--offwhite); color: var(--teal);
+  border-radius: 10px; padding: 2px 8px;
+}
+
+.placement-block {
+  background: var(--navy); border-radius: 20px;
+  padding: 32px; margin-bottom: 28px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+.placement-item { text-align: center; }
+.placement-icon { font-size: 32px; margin-bottom: 8px; }
+.placement-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 16px; color: var(--white); margin-bottom: 6px;
+}
+.placement-desc { font-size: 12px; color: rgba(255,255,255,.65); line-height: 1.55; }
+
+/* ═══════════════════════ §7 DIGITAL ═══════════════════════ */
+
+.digital-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px; margin-bottom: 28px;
+}
+.digital-card {
+  border-radius: 18px; padding: 26px 22px;
+  background: var(--white);
+  box-shadow: 0 4px 22px rgba(13,31,78,.07);
+  border-top: 5px solid var(--teal);
+}
+.digital-card:nth-child(2){border-top-color:var(--purple);}
+.digital-card:nth-child(3){border-top-color:var(--orange);}
+.digital-card:nth-child(4){border-top-color:var(--green);}
+.digital-icon { font-size: 32px; margin-bottom: 10px; }
+.digital-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 18px; color: var(--navy); margin-bottom: 8px;
+}
+.digital-list { list-style: none; }
+.digital-list li {
+  font-size: 13px; color: var(--body-text);
+  padding: 5px 0; border-bottom: 1px solid #f0f3fa;
+  display: flex; gap: 8px; line-height: 1.5;
+}
+.digital-list li:last-child { border-bottom: none; }
+.digital-list li::before { content: '→'; color: var(--teal); font-weight: 800; flex-shrink: 0; }
+
+.ux-table {
+  width: 100%; border-collapse: collapse; margin-bottom: 28px;
+  font-size: 14px;
+}
+.ux-table th {
+  background: var(--navy); color: var(--white);
+  padding: 12px 16px; text-align: left;
+  font-size: 11px; font-weight: 900;
+  letter-spacing: 2px; text-transform: uppercase;
+}
+.ux-table th:first-child { border-radius: 12px 0 0 0; }
+.ux-table th:last-child  { border-radius: 0 12px 0 0; }
+.ux-table td {
+  padding: 11px 16px; border-bottom: 1px solid #eef0f6;
+  color: var(--body-text); vertical-align: top;
+}
+.ux-table tr:last-child td { border-bottom: none; }
+.ux-table tr:nth-child(even) td { background: var(--offwhite); }
+.ux-chip {
+  display: inline-block; font-size: 10px; font-weight: 900;
+  letter-spacing: 1px; text-transform: uppercase;
+  border-radius: 20px; padding: 2px 9px;
+}
+.ux-chip.teal   { background: rgba(0,194,168,.15); color: #007a6b; }
+.ux-chip.purple { background: rgba(123,63,190,.15); color: var(--purple); }
+.ux-chip.orange { background: rgba(255,140,0,.15);  color: #9a5500; }
+
+/* ═══════════════════════ §8 EVENTS ═══════════════════════ */
+
+.collateral-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px; margin-bottom: 28px;
+}
+.collateral-card {
+  border-radius: 18px; overflow: hidden;
+  box-shadow: 0 4px 22px rgba(13,31,78,.08);
+}
+.collateral-top {
+  padding: 24px 22px 20px;
+  display: flex; align-items: flex-start; gap: 14px;
+}
+.collateral-icon { font-size: 34px; flex-shrink: 0; }
+.collateral-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 18px; color: var(--white); line-height: 1.1;
+}
+.collateral-sub { font-size: 12px; color: rgba(255,255,255,.7); margin-top: 3px; }
+.collateral-body {
+  background: var(--white); padding: 18px 22px;
+  font-size: 13px; line-height: 1.65; color: #5a6a8a;
+}
+.spec-tag {
+  display: inline-block; font-size: 10px; font-weight: 900;
+  letter-spacing: .5px; background: var(--offwhite); color: var(--navy);
+  border-radius: 8px; padding: 2px 7px; margin: 3px 3px 3px 0;
+}
+
+.campaign-block {
+  background: linear-gradient(135deg, var(--navy) 0%, #1a3570 100%);
+  border-radius: 20px; padding: 36px 32px; margin-bottom: 28px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+}
+@media(max-width:640px){.campaign-block{grid-template-columns:1fr;}}
+.campaign-col-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 22px; color: var(--white); margin-bottom: 16px;
+}
+.campaign-point {
+  display: flex; gap: 12px; margin-bottom: 12px;
+  align-items: flex-start;
+}
+.cp-bullet {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--teal); display: flex;
+  align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 900; color: var(--navy);
+  flex-shrink: 0; margin-top: 1px;
+}
+.cp-text { font-size: 13px; color: rgba(255,255,255,.8); line-height: 1.6; }
+
+/* ═══════════════════════ §9 BRAND GUIDELINES ═══════════════════════ */
+
+.logo-rules-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 28px;
+}
+@media(max-width:600px){.logo-rules-grid{grid-template-columns:1fr;}}
+.logo-rule-card {
+  border-radius: 16px; overflow: hidden;
+  box-shadow: 0 3px 18px rgba(13,31,78,.07);
+}
+.logo-rule-header {
+  padding: 14px 18px;
+  display: flex; align-items: center; gap: 10px;
+}
+.logo-rule-card.do-card .logo-rule-header  { background: #e8faf0; }
+.logo-rule-card.dont-card .logo-rule-header { background: #fff3e8; }
+.logo-rule-badge {
+  font-size: 10px; font-weight: 900; letter-spacing: 2px;
+  text-transform: uppercase; padding: 3px 10px; border-radius: 20px;
+}
+.logo-rule-card.do-card .logo-rule-badge   { background: var(--green); color: #083d1a; }
+.logo-rule-card.dont-card .logo-rule-badge { background: var(--orange); color: var(--white); }
+.logo-rule-list { padding: 14px 18px 18px; list-style: none; background: var(--white); }
+.logo-rule-list li {
+  font-size: 13px; padding: 6px 0;
+  border-bottom: 1px solid #f0f3fa;
+  display: flex; gap: 10px; line-height: 1.5;
+}
+.logo-rule-list li:last-child { border-bottom: none; }
+
+.tov-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px; margin-bottom: 28px;
+}
+.tov-card {
+  border-radius: 14px; padding: 22px 20px;
+  background: var(--white);
+  box-shadow: 0 3px 14px rgba(13,31,78,.06);
+  position: relative; overflow: hidden;
+}
+.tov-accent {
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 4px;
+}
+.tov-label {
+  font-size: 10px; font-weight: 900; letter-spacing: 2.5px;
+  text-transform: uppercase; color: var(--teal); margin-bottom: 6px;
+}
+.tov-heading {
+  font-family: 'Fredoka One', cursive;
+  font-size: 18px; color: var(--navy); margin-bottom: 8px;
+}
+.tov-desc { font-size: 13px; line-height: 1.65; color: #5a6a8a; }
+.tov-example {
+  margin-top: 10px; padding: 8px 12px;
+  background: var(--offwhite); border-radius: 8px;
+  font-size: 12px; color: var(--navy);
+  font-style: italic; line-height: 1.5;
+}
+
+.messaging-block {
+  background: var(--light-teal);
+  border: 2px solid var(--teal);
+  border-radius: 18px; padding: 28px 32px;
+  margin-bottom: 28px;
+}
+.messaging-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 22px; color: var(--navy); margin-bottom: 16px;
+}
+.msg-row {
+  display: flex; gap: 16px; margin-bottom: 12px;
+  align-items: flex-start;
+}
+.msg-label {
+  font-size: 10px; font-weight: 900; letter-spacing: 2px;
+  text-transform: uppercase; padding: 4px 10px;
+  border-radius: 20px; flex-shrink: 0;
+  min-width: 65px; text-align: center;
+}
+.msg-label.primary { background: var(--navy); color: var(--teal); }
+.msg-label.alt     { background: var(--teal); color: var(--white); }
+.msg-text { font-size: 14px; font-weight: 700; color: var(--navy); line-height: 1.4; }
+
+/* ═══════════════════════ §10 SITEMAP ═══════════════════════ */
+
+.sitemap-wrapper {
+  margin-bottom: 28px;
+}
+.site-tier {
+  margin-bottom: 28px;
+}
+.tier-label {
+  font-size: 10px; font-weight: 900; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--teal);
+  margin-bottom: 12px;
+}
+.tier-pages {
+  display: flex; flex-wrap: wrap; gap: 14px;
+}
+.page-node {
+  border-radius: 14px; overflow: hidden;
+  box-shadow: 0 3px 18px rgba(13,31,78,.07);
+  min-width: 200px; flex: 1; max-width: 280px;
+}
+.page-node-header {
+  padding: 14px 18px;
+  display: flex; align-items: center; gap: 10px;
+}
+.page-node-icon { font-size: 20px; }
+.page-node-name {
+  font-family: 'Fredoka One', cursive;
+  font-size: 16px; color: var(--white);
+}
+.page-node-body {
+  background: var(--white); padding: 12px 18px;
+}
+.page-node-body ul {
+  list-style: none; font-size: 12px; color: #6b7a99;
+}
+.page-node-body ul li {
+  padding: 3px 0; border-bottom: 1px solid #f4f6fa;
+  display: flex; gap: 6px;
+}
+.page-node-body ul li:last-child { border-bottom: none; }
+.page-node-body ul li::before { content: '›'; color: var(--teal); font-weight: 900; }
+.page-cta {
+  padding: 8px 18px;
+  font-size: 10px; font-weight: 900; letter-spacing: 1px;
+  text-transform: uppercase; color: var(--white);
+  display: flex; align-items: center; gap: 6px;
+}
+
+.nav-flow {
+  background: var(--navy); border-radius: 18px;
+  padding: 28px 32px; margin-bottom: 28px;
+}
+.nav-flow-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px; color: var(--white); margin-bottom: 18px;
+}
+.flow-row {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+  margin-bottom: 12px;
+}
+.flow-node {
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 10px; padding: 7px 14px;
+  font-size: 12px; font-weight: 800; color: var(--white);
+}
+.flow-node.primary { background: var(--teal); color: var(--navy); border-color: var(--teal); }
+.flow-node.cta { background: var(--orange); color: var(--white); border-color: var(--orange); }
+.flow-arrow { color: rgba(255,255,255,.5); font-size: 16px; font-weight: 800; }
+
+/* ── FOOTER ── */
+.footer-band {
+  background: var(--navy);
+  padding: 28px 40px;
+  display: flex; align-items: center;
+  justify-content: space-between; flex-wrap: wrap; gap: 16px;
+}
+.footer-brand {
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px; color: var(--white);
+}
+.footer-brand span { color: var(--green); }
+.footer-tagline {
+  font-size: 12px; font-weight: 800; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--yellow);
+}
+.footer-note { font-size: 11px; color: rgba(255,255,255,.4); font-weight: 600; }
+
+/* ── INLINE CALLOUT ── */
+.callout {
+  border-radius: 14px; padding: 20px 24px;
+  margin-bottom: 28px; display: flex; gap: 14px;
+  align-items: flex-start;
+}
+.callout.teal   { background: var(--light-teal); border-left: 5px solid var(--teal); }
+.callout.orange { background: #fff7ef; border-left: 5px solid var(--orange); }
+.callout.purple { background: #f5eeff; border-left: 5px solid var(--purple); }
+.callout-icon { font-size: 22px; flex-shrink: 0; }
+.callout-text { font-size: 14px; line-height: 1.7; color: var(--body-text); }
+.callout-text strong { color: var(--navy); }
+
+/* ── ANIM ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero > * { animation: fadeUp .6s ease both; }
+.hero .hero-eyebrow  { animation-delay: .1s; }
+.hero .hero-title    { animation-delay: .2s; }
+.hero .hero-subtitle { animation-delay: .3s; }
+.hero .hero-pills    { animation-delay: .4s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="sticky-nav">
+  <div class="nav-brand">Proteus <span>Kids</span></div>
+  <a class="nav-link" href="#s3">§3 Typography</a>
+  <a class="nav-link" href="#s4">§4 Certificates</a>
+  <a class="nav-link" href="#s5">§5 Stickers</a>
+  <a class="nav-link" href="#s6">§6 Merchandise</a>
+  <a class="nav-link" href="#s7">§7 Digital</a>
+  <a class="nav-link" href="#s8">§8 Events</a>
+  <a class="nav-link" href="#s9">§9 Brand Guidelines</a>
+  <a class="nav-link" href="#s10">§10 Sitemap</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <p class="hero-eyebrow">Proteus Kids Sports · Brand Strategy Document · 2025</p>
+  <h1 class="hero-title">Brand Guide <span class="hi">Sections 3–10</span></h1>
+  <p class="hero-subtitle">Typography · Certificates · Stickers · Merch · Digital · Events · Guidelines · Sitemap</p>
+  <div class="hero-pills">
+    <span class="hero-pill t">§3 Typography &amp; Color</span>
+    <span class="hero-pill g">§4 Certificates &amp; Rewards</span>
+    <span class="hero-pill o">§5 Sticker Collectibles</span>
+    <span class="hero-pill p">§6 Merchandise</span>
+    <span class="hero-pill y">§7 Digital Assets</span>
+    <span class="hero-pill t">§8 Events &amp; Marketing</span>
+    <span class="hero-pill g">§9 Brand Guidelines</span>
+    <span class="hero-pill o">§10 Sitemap</span>
+  </div>
+</header>
+
+<div class="wrapper">
+
+<!-- ════════════════════ SECTION 3 ════════════════════ -->
+<section class="section-block" id="s3">
+  <div class="section-header">
+    <div class="section-num">03</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Brand Identity</p>
+      <h2 class="section-title">Typography &amp; Color System</h2>
+      <p class="section-lead">A consistent typographic voice and vibrant color palette are the foundation of the Proteus Kids Sports brand. Every font choice, hex value, and gradient is purposefully selected to feel <strong>energetic, inclusive, and unmistakably Proto</strong>.</p>
+    </div>
+  </div>
+
+  <!-- PRIMARY FONTS -->
+  <div class="type-block">
+    <p class="type-block-title">Primary Typefaces</p>
+    <div class="font-demo">
+      <div class="font-card">
+        <p class="font-meta">Display / Headlines</p>
+        <p class="font-sample-fredoka">Fredoka One</p>
+        <p style="font-family:'Fredoka One',cursive;font-size:16px;color:#00C2A8;margin-bottom:10px;">Play. Learn. Grow. Together.</p>
+        <ul class="font-rules">
+          <li>All section headlines &amp; hero text</li>
+          <li>Certificate titles &amp; award names</li>
+          <li>Mascot speech bubbles &amp; sticker labels</li>
+          <li>Navigation &amp; CTA button labels</li>
+          <li>Minimum size: 18px digital / 14pt print</li>
+        </ul>
+      </div>
+      <div class="font-card">
+        <p class="font-meta">Body / Support</p>
+        <p class="font-sample-nunito">Nunito — Bold &amp; Regular</p>
+        <p style="font-family:'Nunito',sans-serif;font-size:14px;color:#5a6a8a;margin-bottom:10px;">Approachable, rounded, and highly legible at any size.</p>
+        <ul class="font-rules">
+          <li>Body copy &amp; descriptive text</li>
+          <li>Coach notes &amp; parent communications</li>
+          <li>Progress trackers &amp; form labels</li>
+          <li>Caption text under images</li>
+          <li>Minimum size: 13px digital / 10pt print</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- TYPE SCALE -->
+  <div class="type-block">
+    <p class="type-block-title">Typographic Scale</p>
+    <div class="type-scale-row">
+      <span class="ts-label">Display</span>
+      <span class="ts-sample" style="font-family:'Fredoka One',cursive;font-size:48px;color:var(--navy);line-height:1;">Proto</span>
+      <span style="font-size:12px;color:#8896b3;margin-left:auto;">Fredoka One · 48–72px · Hero + Splash screens</span>
+    </div>
+    <div class="type-scale-row">
+      <span class="ts-label">H1</span>
+      <span class="ts-sample" style="font-family:'Fredoka One',cursive;font-size:36px;color:var(--navy);line-height:1;">Section Titles</span>
+      <span style="font-size:12px;color:#8896b3;margin-left:auto;">Fredoka One · 32–38px</span>
+    </div>
+    <div class="type-scale-row">
+      <span class="ts-label">H2</span>
+      <span class="ts-sample" style="font-family:'Fredoka One',cursive;font-size:26px;color:var(--navy);">Card &amp; Module Heads</span>
+      <span style="font-size:12px;color:#8896b3;margin-left:auto;">Fredoka One · 22–28px</span>
+    </div>
+    <div class="type-scale-row">
+      <span class="ts-label">Lead Body</span>
+      <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-weight:800;font-size:18px;">Intro paragraph copy</span>
+      <span style="font-size:12px;color:#8896b3;margin-left:auto;">Nunito 800 · 16–18px</span>
+    </div>
+    <div class="type-scale-row">
+      <span class="ts-label">Body</span>
+      <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-weight:600;font-size:15px;">Regular narrative &amp; description text</span>
+      <span style="font-size:12px;color:#8896b3;margin-left:auto;">Nunito 600 · 14–16px</span>
+    </div>
+    <div class="type-scale-row">
+      <span class="ts-label">Label / Tag</span>
+      <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-weight:900;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);">EYEBROW · CAPTION · BADGE</span>
+      <span style="font-size:12px;color:#8896b3;margin-left:auto;">Nunito 900 · 10–12px · ALL CAPS</span>
+    </div>
+  </div>
+
+  <!-- COLOR PALETTE -->
+  <div class="type-block">
+    <p class="type-block-title">Primary Color Palette</p>
+    <div class="palette-grid">
+      <div class="swatch">
+        <div class="swatch-color" style="background:#0D1F4E;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Proto Navy</div>
+          <div class="swatch-codes">
+            HEX: #0D1F4E<br>RGB: 13, 31, 78<br>CMYK: 98, 87, 26, 15
+          </div>
+          <div class="swatch-role">Primary Brand</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#00C2A8;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Proto Teal</div>
+          <div class="swatch-codes">
+            HEX: #00C2A8<br>RGB: 0, 194, 168<br>CMYK: 77, 0, 37, 0
+          </div>
+          <div class="swatch-role">Signature Accent</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#3DD66B;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Proto Green</div>
+          <div class="swatch-codes">
+            HEX: #3DD66B<br>RGB: 61, 214, 107<br>CMYK: 60, 0, 67, 0
+          </div>
+          <div class="swatch-role">Growth &amp; Positive</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#FF8C00;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Proto Orange</div>
+          <div class="swatch-codes">
+            HEX: #FF8C00<br>RGB: 255, 140, 0<br>CMYK: 0, 45, 100, 0
+          </div>
+          <div class="swatch-role">Energy &amp; CTAs</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#7B3FBE;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Proto Purple</div>
+          <div class="swatch-codes">
+            HEX: #7B3FBE<br>RGB: 123, 63, 190<br>CMYK: 60, 78, 0, 0
+          </div>
+          <div class="swatch-role">Achievement</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#FFD600;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Proto Yellow</div>
+          <div class="swatch-codes">
+            HEX: #FFD600<br>RGB: 255, 214, 0<br>CMYK: 0, 16, 100, 0
+          </div>
+          <div class="swatch-role">Stars &amp; Celebration</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#F4F8FF;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Cloud White</div>
+          <div class="swatch-codes">
+            HEX: #F4F8FF<br>RGB: 244, 248, 255<br>CMYK: 4, 2, 0, 0
+          </div>
+          <div class="swatch-role">Backgrounds</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRADIENTS -->
+  <div class="type-block">
+    <p class="type-block-title">Approved Gradients &amp; Visual Textures</p>
+    <div class="grad-row">
+      <div class="grad-card" style="background:linear-gradient(135deg,#0D1F4E,#1a3570);">Proto Navy Depth</div>
+      <div class="grad-card" style="background:linear-gradient(135deg,#00C2A8,#3DD66B);">Teal to Green (Growth)</div>
+      <div class="grad-card" style="background:linear-gradient(135deg,#7B3FBE,#0D1F4E);">Purple Prestige</div>
+      <div class="grad-card" style="background:linear-gradient(135deg,#FF8C00,#FFD600);">Sunshine Energy</div>
+      <div class="grad-card" style="background:linear-gradient(135deg,#3DD66B,#00C2A8);">Sport Vibrancy</div>
+    </div>
+    <div class="bg-patterns">
+      <div class="bg-pat-card">
+        <div class="bg-pat-title">Dot &amp; Confetti Pattern</div>
+        <div class="bg-pat-desc">Scattered small dots or confetti shapes in brand colors on Cloud White. Ideal for certificate backgrounds, sticker sheet backgrounds, and event flyer accents. Use at 8–15% opacity to stay non-distracting.</div>
+      </div>
+      <div class="bg-pat-card">
+        <div class="bg-pat-title">Diagonal Speed Lines</div>
+        <div class="bg-pat-desc">Thin parallel lines at 45° in Proto Teal or Navy on white. Adds energy and movement to merchandise, banners, and digital headers. Keep line weight 1–2px and spacing 12–18px.</div>
+      </div>
+      <div class="bg-pat-card">
+        <div class="bg-pat-title">Radial Glow / Spotlight</div>
+        <div class="bg-pat-desc">Soft radial gradient from Proto Teal at centre to Navy at edge. Used behind mascot hero placements and digital splash screens. Creates a stage-ready, celebratory atmosphere for Proto's key appearances.</div>
+      </div>
+      <div class="bg-pat-card">
+        <div class="bg-pat-title">Star &amp; Burst Texture</div>
+        <div class="bg-pat-desc">Small 4-point stars and angular burst shapes scattered at varying scales in Proto Yellow and Green. Appears on reward cards, certificates, and sticker sheet margins to reinforce achievement and celebration.</div>
+      </div>
+    </div>
+
+    <div class="callout teal">
+      <span class="callout-icon">🖨️</span>
+      <p class="callout-text"><strong>Print Notes:</strong> All CMYK values are calibrated for CMYK offset and digital print. For spot-colour applications (merchandise embroidery, event banners), Proto Navy maps to Pantone 289 C, Proto Teal to Pantone 3255 C, Proto Green to Pantone 360 C, Proto Orange to Pantone 152 C, and Proto Purple to Pantone 2617 C. Always request a physical proof when printing merchandise in bulk.</p>
+    </div>
+    <div class="callout orange">
+      <span class="callout-icon">📱</span>
+      <p class="callout-text"><strong>Digital Notes:</strong> All HEX values are sRGB. Ensure minimum contrast ratios of 4.5:1 for body text (WCAG AA) and 3:1 for large/headline text. Proto Yellow on white fails accessibility — always pair with Navy or dark backgrounds. The Cloud White background (#F4F8FF) subtly reduces eye strain for child-facing digital interfaces.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 4 ════════════════════ -->
+<section class="section-block" id="s4">
+  <div class="section-header">
+    <div class="section-num">04</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Recognition System</p>
+      <h2 class="section-title">Certificates &amp; Rewards</h2>
+      <p class="section-lead">Certificates are a cornerstone of the Proteus Kids Sports recognition experience. Thoughtfully designed, they mark every milestone — from first participation to full program completion — and are something children <strong>genuinely treasure and display with pride</strong>.</p>
+    </div>
+  </div>
+
+  <!-- CERTIFICATE TEMPLATES -->
+  <div class="type-block">
+    <p class="type-block-title">Certificate Template Library</p>
+    <div class="cert-grid">
+      <!-- Achievement Award -->
+      <div class="cert-card">
+        <div class="cert-header" style="background:linear-gradient(135deg,#0D1F4E,#1a3570);">
+          <span class="cert-icon">⭐</span>
+          <div>
+            <div class="cert-type">Great Job!</div>
+            <div class="cert-sub">Achievement Award</div>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div class="cert-fields">
+            <div class="cert-field"><span class="cert-field-icon">👤</span><span class="cert-field-label">Child's Name:</span><span class="cert-field-val">Editable field</span></div>
+            <div class="cert-field"><span class="cert-field-icon">🏅</span><span class="cert-field-label">Achievement:</span><span class="cert-field-val">Custom text</span></div>
+            <div class="cert-field"><span class="cert-field-icon">📅</span><span class="cert-field-label">Date:</span><span class="cert-field-val">DD/MM/YYYY</span></div>
+            <div class="cert-field"><span class="cert-field-icon">🏫</span><span class="cert-field-label">Coach/Program:</span><span class="cert-field-val">Editable field</span></div>
+          </div>
+          <p class="cert-notes">Design: Proto Footy or Basketball pose. Navy/Teal border with star corner accents. Teal ribbon rosette with gold star centre. Confetti scatter on white background.</p>
+        </div>
+      </div>
+      <!-- Way to Go -->
+      <div class="cert-card">
+        <div class="cert-header" style="background:linear-gradient(135deg,#FF8C00,#e67a00);">
+          <span class="cert-icon">🏀</span>
+          <div>
+            <div class="cert-type">Way to Go!</div>
+            <div class="cert-sub">Certificate of Achievement</div>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div class="cert-fields">
+            <div class="cert-field"><span class="cert-field-icon">👤</span><span class="cert-field-label">Child's Name:</span><span class="cert-field-val">Editable field</span></div>
+            <div class="cert-field"><span class="cert-field-icon">💪</span><span class="cert-field-label">Skill Shown:</span><span class="cert-field-val">Dedication / Effort / Teamwork</span></div>
+            <div class="cert-field"><span class="cert-field-icon">📅</span><span class="cert-field-label">Date:</span><span class="cert-field-val">DD/MM/YYYY</span></div>
+            <div class="cert-field"><span class="cert-field-icon">🏫</span><span class="cert-field-label">Coach:</span><span class="cert-field-val">Editable field</span></div>
+          </div>
+          <p class="cert-notes">Design: Proto Basketball pose. Orange/yellow border with basketball motif corners. Orange ribbon with gold star. Clean white field, brand tagline footer.</p>
+        </div>
+      </div>
+      <!-- Keep It Up -->
+      <div class="cert-card">
+        <div class="cert-header" style="background:linear-gradient(135deg,#3DD66B,#28b556);">
+          <span class="cert-icon">🎾</span>
+          <div>
+            <div class="cert-type">Keep It Up!</div>
+            <div class="cert-sub">Milestone Achieved</div>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div class="cert-fields">
+            <div class="cert-field"><span class="cert-field-icon">👤</span><span class="cert-field-label">Child's Name:</span><span class="cert-field-val">Editable field</span></div>
+            <div class="cert-field"><span class="cert-field-icon">📈</span><span class="cert-field-label">Milestone:</span><span class="cert-field-val">Skill/session/week #</span></div>
+            <div class="cert-field"><span class="cert-field-icon">📅</span><span class="cert-field-label">Date:</span><span class="cert-field-val">DD/MM/YYYY</span></div>
+            <div class="cert-field"><span class="cert-field-icon">🏫</span><span class="cert-field-label">Program:</span><span class="cert-field-val">Editable field</span></div>
+          </div>
+          <p class="cert-notes">Design: Proto Tennis pose. Green border with racket &amp; ball corners. Mid-program reinforcement certificate. Bright green headline, "growing, learning" body copy.</p>
+        </div>
+      </div>
+      <!-- You Did It -->
+      <div class="cert-card">
+        <div class="cert-header" style="background:linear-gradient(135deg,#7B3FBE,#5e2f94);">
+          <span class="cert-icon">🏊</span>
+          <div>
+            <div class="cert-type">You Did It!</div>
+            <div class="cert-sub">Program Completion</div>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div class="cert-fields">
+            <div class="cert-field"><span class="cert-field-icon">👤</span><span class="cert-field-label">Child's Name:</span><span class="cert-field-val">Editable field</span></div>
+            <div class="cert-field"><span class="cert-field-icon">🎓</span><span class="cert-field-label">Program:</span><span class="cert-field-val">Multi-Sport / specific sport</span></div>
+            <div class="cert-field"><span class="cert-field-icon">📅</span><span class="cert-field-label">Completion Date:</span><span class="cert-field-val">DD/MM/YYYY</span></div>
+            <div class="cert-field"><span class="cert-field-icon">✍️</span><span class="cert-field-label">Signed By:</span><span class="cert-field-val">Coach + Director</span></div>
+          </div>
+          <p class="cert-notes">Design: Proto Swim pose with water splash. Purple border, gold foil star, double-ribbon rosette. Premium finish option — ideal for end-of-season ceremonies.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DESIGN PRINCIPLES -->
+  <div class="type-block">
+    <p class="type-block-title">Design Principles &amp; Decorative Elements</p>
+    <div class="callout purple">
+      <span class="callout-icon">🎨</span>
+      <p class="callout-text"><strong>Mascot Placement:</strong> Proto always appears in a sport-specific pose matching the program or achievement context. Proto occupies the lower-left or lower-right of the certificate, at a scale of 20–25% of certificate height. The mascot should never overlap the child's name or primary achievement text.</p>
+    </div>
+    <div class="guideline-row">
+      <div class="gl-card do">
+        <div class="gl-badge">✅ Always Include</div>
+        <ul class="gl-list">
+          <li><span>✦</span> Child's full first name in Fredoka One at 28–36pt</li>
+          <li><span>✦</span> Proteus Kids Sports logo in footer area</li>
+          <li><span>✦</span> Date and coach/program field with editable line</li>
+          <li><span>✦</span> At least one ribbon, rosette, or star element</li>
+          <li><span>✦</span> Brand tagline: "Play. Learn. Grow. Together."</li>
+          <li><span>✦</span> Proto mascot in a sport-relevant dynamic pose</li>
+          <li><span>✦</span> Decorative border matching the certificate tier colour</li>
+        </ul>
+      </div>
+      <div class="gl-card dont">
+        <div class="gl-badge">⛔ Never Do</div>
+        <ul class="gl-list">
+          <li><span>✦</span> Use more than 3 brand colours on a single certificate</li>
+          <li><span>✦</span> Use serif fonts (they read "old school" rather than energetic)</li>
+          <li><span>✦</span> Place the Proto logo mascot at the same scale as the logo</li>
+          <li><span>✦</span> Leave child name, date, or coach fields blank at print time</li>
+          <li><span>✦</span> Use unlicensed clip-art or non-brand stock imagery</li>
+          <li><span>✦</span> Reduce certificate to smaller than A5 for print</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- USAGE GUIDE -->
+  <div class="type-block">
+    <p class="type-block-title">Usage Guidelines by Sport &amp; Milestone</p>
+    <table class="ux-table">
+      <thead>
+        <tr><th>Certificate Type</th><th>Trigger Event</th><th>Proto Pose</th><th>Colour Theme</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Achievement Award</strong></td><td>Notable skill breakthrough</td><td>Footy / Basketball</td><td><span class="ux-chip teal">Navy + Teal</span></td></tr>
+        <tr><td><strong>Way to Go</strong></td><td>Effort &amp; sportsmanship</td><td>Basketball</td><td><span class="ux-chip orange">Orange + Gold</span></td></tr>
+        <tr><td><strong>Milestone Achieved</strong></td><td>Mid-program check-in</td><td>Tennis / Athletics</td><td><span class="ux-chip teal">Green + White</span></td></tr>
+        <tr><td><strong>Program Completion</strong></td><td>End of term / program</td><td>Swim</td><td><span class="ux-chip purple">Purple + Gold</span></td></tr>
+        <tr><td><strong>Holiday Program</strong></td><td>Holiday camp attendance</td><td>Cricket / Athletics</td><td><span class="ux-chip orange">Navy + Orange</span></td></tr>
+        <tr><td><strong>Team Player</strong></td><td>Exceptional teamwork</td><td>Footy pair</td><td><span class="ux-chip teal">Teal + Navy</span></td></tr>
+      </tbody>
+    </table>
+    <div class="callout teal">
+      <span class="callout-icon">📄</span>
+      <p class="callout-text"><strong>Print spec:</strong> A4 landscape orientation. 300 DPI minimum for print. Supply as PDF/X-1a for commercial print or high-quality PDF for digital distribution. Digital versions may be sent as email attachments (PDF) or displayed on a parent-facing dashboard as a downloadable reward.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 5 ════════════════════ -->
+<section class="section-block" id="s5">
+  <div class="section-header">
+    <div class="section-num">05</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Collectibles System</p>
+      <h2 class="section-title">Sticker Sheets &amp; Collectibles</h2>
+      <p class="section-lead">Stickers are one of the most powerful engagement tools in youth sports. Proto collectibles give children a tangible, <strong>exciting, gamified layer of recognition</strong> — building anticipation, positive reinforcement, and the irresistible pull of "gotta collect 'em all."</p>
+    </div>
+  </div>
+
+  <!-- SPORT VARIANTS -->
+  <div class="type-block">
+    <p class="type-block-title">Proto Sport Variant Stickers — Collectible Series</p>
+    <div class="sticker-grid">
+      <div class="sticker-card">
+        <span class="sticker-emoji">⚽</span>
+        <div class="sticker-name">Proto Footy</div>
+        <span class="sticker-sport" style="background:#e8fff0;color:#1a7a3d;">Football</span>
+        <p style="font-size:11px;color:#8896b3;margin-top:8px;line-height:1.5;">Proto kicking, green jersey, soccer boots. Navy outline, teal shadow.</p>
+      </div>
+      <div class="sticker-card">
+        <span class="sticker-emoji">🏀</span>
+        <div class="sticker-name">Proto Basketball</div>
+        <span class="sticker-sport" style="background:#fff3e8;color:#8a4000;">Basketball</span>
+        <p style="font-size:11px;color:#8896b3;margin-top:8px;line-height:1.5;">Proto slam dunking, orange jersey, dynamic jump pose.</p>
+      </div>
+      <div class="sticker-card">
+        <span class="sticker-emoji">🎾</span>
+        <div class="sticker-name">Proto Tennis</div>
+        <span class="sticker-sport" style="background:#f5eeff;color:#5e2f94;">Tennis</span>
+        <p style="font-size:11px;color:#8896b3;margin-top:8px;line-height:1.5;">Proto mid-swing, white and purple kit, swinging racket.</p>
+      </div>
+      <div class="sticker-card">
+        <span class="sticker-emoji">🏊</span>
+        <div class="sticker-name">Proto Swim</div>
+        <span class="sticker-sport" style="background:#e0faf7;color:#007a6b;">Swimming</span>
+        <p style="font-size:11px;color:#8896b3;margin-top:8px;line-height:1.5;">Proto diving through water splash, goggles, swim cap.</p>
+      </div>
+      <div class="sticker-card">
+        <span class="sticker-emoji">🏃</span>
+        <div class="sticker-name">Proto Athletics</div>
+        <span class="sticker-sport" style="background:#fff7ef;color:#8a4000;">Athletics</span>
+        <p style="font-size:11px;color:#8896b3;margin-top:8px;line-height:1.5;">Proto sprinting, speed lines, athletic vest in orange.</p>
+      </div>
+      <div class="sticker-card">
+        <span class="sticker-emoji">🏏</span>
+        <div class="sticker-name">Proto Cricket</div>
+        <span class="sticker-sport" style="background:#e8fff0;color:#1a7a3d;">Cricket</span>
+        <p style="font-size:11px;color:#8896b3;margin-top:8px;line-height:1.5;">Proto mid-batting swing, red helmet, green &amp; white kit.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOTIVATIONAL BADGES -->
+  <div class="type-block">
+    <p class="type-block-title">Motivational Badges &amp; Achievement Stamps</p>
+    <div class="badge-grid">
+      <div class="badge-item" style="background:linear-gradient(135deg,#00C2A8,#28b556);">⭐ Awesome!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#3DD66B,#00C2A8);">👍 Well Done!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#7B3FBE,#5e2f94);">🔥 Keep Going!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#0D1F4E,#1a3570);">🤝 Team Player!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#FF8C00,#e67a00);">🎯 Focus!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#FFD600,#FF8C00);" style="color:#0D1F4E;">🏆 Never Give Up!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#7B3FBE,#00C2A8);">💡 Improvement!</div>
+      <div class="badge-item" style="background:linear-gradient(135deg,#3DD66B,#FFD600);" style="color:#0D1F4E;">💪 Courage!</div>
+    </div>
+    <div class="callout teal">
+      <span class="callout-icon">🎨</span>
+      <p class="callout-text"><strong>Design Spec:</strong> Each sticker features a white knockout border (3–4pt stroke) to allow peel-and-stick on any background. Badge stickers are circular at 50mm diameter. Sport variant stickers are irregularly die-cut following Proto's outline, approximately 60×65mm. All stickers use UV-laminate finish for durability and vivid colour reproduction.</p>
+    </div>
+  </div>
+
+  <!-- STRATEGY -->
+  <div class="type-block">
+    <p class="type-block-title">Engagement &amp; Positive Reinforcement Strategy</p>
+    <div class="sticker-strategy">
+      <div class="strategy-card">
+        <div class="strategy-icon">📊</div>
+        <div class="strategy-title">Progress Tracking</div>
+        <div class="strategy-desc">Children receive stickers mapped to skill milestones and values (Teamwork, Effort, Respect, Focus, Courage, Improvement). Coaches record awards on the progress tracker sheet.</div>
+      </div>
+      <div class="strategy-card">
+        <div class="strategy-icon">📖</div>
+        <div class="strategy-title">Sticker Passport</div>
+        <div class="strategy-desc">Each child receives a personalised Proto Sticker Passport — a mini booklet with 30 slots to fill across a program. Completing the passport earns a digital reward badge and a printed completion certificate.</div>
+      </div>
+      <div class="strategy-card">
+        <div class="strategy-icon">🌐</div>
+        <div class="strategy-title">Digital Parallels</div>
+        <div class="strategy-desc">Every physical sticker has a digital twin unlockable via the parent app. Children scan a QR code on the sticker to add it to their online collection, creating a bridge between physical rewards and digital engagement.</div>
+      </div>
+      <div class="strategy-card">
+        <div class="strategy-icon">🎁</div>
+        <div class="strategy-title">Rarity Tiers</div>
+        <div class="strategy-desc">Standard sport stickers are common; values badges are uncommon; "Proto Legend" foil holographic stickers are rare, awarded for exceptional program-long achievements. Rarity drives excitement and collection motivation.</div>
+      </div>
+    </div>
+
+    <div class="guideline-row">
+      <div class="gl-card do">
+        <div class="gl-badge">✅ Digital Application</div>
+        <ul class="gl-list">
+          <li><span>✦</span> PNG with transparent background at 2× (300px min) for app use</li>
+          <li><span>✦</span> Animated versions available: Proto bounces on reward unlock</li>
+          <li><span>✦</span> WhatsApp and social-shareable 1:1 square versions included</li>
+          <li><span>✦</span> Dark mode variants for app dark backgrounds</li>
+        </ul>
+      </div>
+      <div class="gl-card dont">
+        <div class="gl-badge">✅ Print Application</div>
+        <ul class="gl-list">
+          <li><span>✦</span> Sheet size: A4 (6–8 stickers per sheet for home printing)</li>
+          <li><span>✦</span> Commercial: Order on BOPP glossy label stock, 4-colour + spot white</li>
+          <li><span>✦</span> Minimum order: 500 sheets — partner with approved print supplier</li>
+          <li><span>✦</span> Include bleed and cut marks for all print-ready files</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 6 ════════════════════ -->
+<section class="section-block" id="s6">
+  <div class="section-header">
+    <div class="section-num">06</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Revenue &amp; Brand Extension</p>
+      <h2 class="section-title">Merchandise &amp; Apparel</h2>
+      <p class="section-lead">Proteus Kids Sports merchandise transforms every child into a walking brand ambassador. Thoughtfully designed, <strong>high-quality items create pride, build community, and open a meaningful revenue channel</strong> for programs, schools, and clubs.</p>
+    </div>
+  </div>
+
+  <!-- ITEMS -->
+  <div class="type-block">
+    <p class="type-block-title">Core Merchandise Range</p>
+    <div class="merch-grid">
+      <div class="merch-card">
+        <div class="merch-img" style="background:linear-gradient(135deg,#0D1F4E,#1a3570);">👕</div>
+        <div class="merch-info">
+          <div class="merch-name">Training T-Shirt</div>
+          <div class="merch-desc">100% performance polyester. Navy base with teal &amp; green Proto wordmark on chest. Proto mascot back graphic. Available in kids XS–XL.</div>
+          <div class="merch-tags"><span class="merch-tag">Screen Print</span><span class="merch-tag">Kids Sizes</span></div>
+        </div>
+      </div>
+      <div class="merch-card">
+        <div class="merch-img" style="background:linear-gradient(135deg,#1a3570,#0D1F4E);">🧢</div>
+        <div class="merch-info">
+          <div class="merch-name">Snapback Cap</div>
+          <div class="merch-desc">Navy structured cap with embroidered white "P" logo on front panel. Teal underbrim. Adjustable snapback — one size fits most kids.</div>
+          <div class="merch-tags"><span class="merch-tag">Embroidery</span><span class="merch-tag">One Size</span></div>
+        </div>
+      </div>
+      <div class="merch-card">
+        <div class="merch-img" style="background:linear-gradient(135deg,#00C2A8,#3DD66B);">🎒</div>
+        <div class="merch-info">
+          <div class="merch-name">Drawstring Bag</div>
+          <div class="merch-desc">Navy ripstop nylon. Full-front Proto Kids Sports print. Teal drawstring cords. 10L capacity — perfect for sport kit, snacks, and rewards.</div>
+          <div class="merch-tags"><span class="merch-tag">Full Print</span><span class="merch-tag">10L</span></div>
+        </div>
+      </div>
+      <div class="merch-card">
+        <div class="merch-img" style="background:linear-gradient(135deg,#3DD66B,#00C2A8);">🍶</div>
+        <div class="merch-info">
+          <div class="merch-name">Water Bottle</div>
+          <div class="merch-desc">500ml BPA-free Tritan bottle. Teal lid, navy body. Debossed Proto "P" + wordmark. Dishwasher safe. Carabiner clip attachment.</div>
+          <div class="merch-tags"><span class="merch-tag">BPA Free</span><span class="merch-tag">500ml</span></div>
+        </div>
+      </div>
+      <div class="merch-card">
+        <div class="merch-img" style="background:linear-gradient(135deg,#7B3FBE,#5e2f94);">🧥</div>
+        <div class="merch-info">
+          <div class="merch-name">Hoodie / Fleece</div>
+          <div class="merch-desc">80/20 cotton-poly blend. Navy with Proto Kids Sports embroidered chest logo. Kangaroo pocket. Available in kids S–XL and adult S–XXL for coaches.</div>
+          <div class="merch-tags"><span class="merch-tag">Embroidery</span><span class="merch-tag">All Ages</span></div>
+        </div>
+      </div>
+      <div class="merch-card">
+        <div class="merch-img" style="background:linear-gradient(135deg,#FF8C00,#FFD600);">🔑</div>
+        <div class="merch-info">
+          <div class="merch-name">Keychain / Bag Tag</div>
+          <div class="merch-desc">55mm circular PVC keyring. Full-colour Proto face graphic on navy background. Gloss laminate. Split ring + clasp. Popular as completion rewards.</div>
+          <div class="merch-tags"><span class="merch-tag">PVC Print</span><span class="merch-tag">Reward Item</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MASCOT PLACEMENT -->
+  <div class="placement-block">
+    <div class="placement-item">
+      <div class="placement-icon">👕</div>
+      <div class="placement-title">Chest Left</div>
+      <div class="placement-desc">Standard placement for "P" icon or small wordmark. Used on all T-shirts and hoodies. 70–90mm wide.</div>
+    </div>
+    <div class="placement-item">
+      <div class="placement-icon">🔙</div>
+      <div class="placement-title">Full Back</div>
+      <div class="placement-desc">Hero Proto mascot or full wordmark treatment. Max 260mm wide. Reserved for T-shirts and hoodies.</div>
+    </div>
+    <div class="placement-item">
+      <div class="placement-icon">🧢</div>
+      <div class="placement-title">Front Panel</div>
+      <div class="placement-desc">Embroidery-only zone. Simplified "P" icon at 40–50mm. 6-colour embroidery max. Navy base works best.</div>
+    </div>
+    <div class="placement-item">
+      <div class="placement-icon">🎒</div>
+      <div class="placement-title">Full Front</div>
+      <div class="placement-desc">Full-colour heat transfer or screen print. Bags and bottles. Full bleed to edges on drawstring bags.</div>
+    </div>
+  </div>
+
+  <div class="type-block">
+    <p class="type-block-title">Simplified Proto for Embroidery &amp; Small-Format Print</p>
+    <div class="callout teal">
+      <span class="callout-icon">🧵</span>
+      <p class="callout-text"><strong>Embroidery Simplification Rules:</strong> When using Proto for embroidery (caps, hoodies, bags), use the simplified "P" icon or wordmark only. The full mascot illustration requires a minimum of 60mm height for embroidery fidelity and is not recommended below this size. Limit embroidery to 6 colours maximum. Remove fine details such as eyelashes, individual scales, and tail curls — they will not reproduce cleanly at small scale. The simplified icon maintains full brand recognition.</p>
+    </div>
+    <div class="callout orange">
+      <span class="callout-icon">🏆</span>
+      <p class="callout-text"><strong>Event Kits &amp; Limited Editions:</strong> Seasonal event kits (Holiday Sports Program, End-of-Season Series) may feature a limited colour variant — for example, a summer kit in Cloud White with Proto Orange and Teal, or a winter kit in Deep Navy with Yellow and Purple accents. Limited edition items should carry a unique event badge on the label and, if possible, a numbered edition (e.g., "Holiday 2025 Series — #42 of 200"). These drive collector behaviour and event attendance.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 7 ════════════════════ -->
+<section class="section-block" id="s7">
+  <div class="section-header">
+    <div class="section-num">07</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Digital Experience</p>
+      <h2 class="section-title">Digital &amp; Interactive Assets</h2>
+      <p class="section-lead">The digital layer of Proteus Kids Sports extends the physical brand into screens, apps, and interactive experiences — keeping children <strong>engaged between sessions and parents informed and invested</strong> in their child's progress.</p>
+    </div>
+  </div>
+
+  <div class="digital-grid">
+    <div class="digital-card">
+      <div class="digital-icon">📱</div>
+      <div class="digital-title">App Icons &amp; Splash Screens</div>
+      <ul class="digital-list">
+        <li>Primary icon: Proto face on Navy circle, 1024×1024px</li>
+        <li>Alternate: "P" Fredoka One letterform on Teal-to-Green gradient</li>
+        <li>Splash screen: full Proto mascot on Radial Teal/Navy background, animated entrance bounce (0.4s ease-out)</li>
+        <li>Loading state: Proto tail wag loop animation</li>
+        <li>Export formats: iOS @1x / @2x / @3x + Android adaptive</li>
+      </ul>
+    </div>
+    <div class="digital-card">
+      <div class="digital-icon">📊</div>
+      <div class="digital-title">Gamified Progress Tracker</div>
+      <ul class="digital-list">
+        <li>Child-facing dashboard showing skill bars per sport</li>
+        <li>XP points system: earn Proto Points per session</li>
+        <li>Animated level-up sequence: Proto celebrates each tier</li>
+        <li>Star constellation visual — connect dots as skills unlock</li>
+        <li>Weekly streak counter with Proto "Keep Going!" badge reward</li>
+        <li>Exportable progress PDF for parents</li>
+      </ul>
+    </div>
+    <div class="digital-card">
+      <div class="digital-icon">👩‍👧</div>
+      <div class="digital-title">Parent Dashboard</div>
+      <ul class="digital-list">
+        <li>Clean, Navy + Cloud White UI — professional parent tone</li>
+        <li>Session attendance log with Proto stamp for each attended session</li>
+        <li>Coach notes panel updated post-session</li>
+        <li>Certificate download centre (PDF, shareable link)</li>
+        <li>Upcoming program &amp; event calendar integration</li>
+        <li>Push notification opt-in for milestones &amp; achievements</li>
+      </ul>
+    </div>
+    <div class="digital-card">
+      <div class="digital-icon">🏅</div>
+      <div class="digital-title">Digital Collectibles &amp; Rewards</div>
+      <ul class="digital-list">
+        <li>Digital sticker wallet — mirrors physical sticker passport</li>
+        <li>Scan-to-unlock via QR code on physical stickers</li>
+        <li>Animated badge reveal: Proto pops from behind a bubble</li>
+        <li>Rare "Proto Legend" foil-effect digital badge — unlocked via coach</li>
+        <li>Shareable social card: child's name + achievement + Proto art</li>
+        <li>Digital certificate linked to child's profile permanently</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- UX GUIDELINES -->
+  <div class="type-block">
+    <p class="type-block-title">UX/UI Guidelines — Animations, Colour &amp; Engagement Cues</p>
+    <table class="ux-table">
+      <thead>
+        <tr><th>Element</th><th>Animation / Behaviour</th><th>Colour Token</th><th>Context</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Proto Hero (Splash)</strong></td><td>Bounce-in from bottom, scale 0.8→1.0, 0.4s ease-out</td><td><span class="ux-chip teal">Radial Navy/Teal BG</span></td><td>App launch</td></tr>
+        <tr><td><strong>Level Up Sequence</strong></td><td>Stars burst outward from Proto, screen flash teal, 0.6s</td><td><span class="ux-chip teal">Teal + Yellow Stars</span></td><td>XP milestone</td></tr>
+        <tr><td><strong>Badge Unlock</strong></td><td>Badge flips from back (Navy) to front (badge face), 0.5s flip</td><td><span class="ux-chip purple">Purple Shimmer</span></td><td>Sticker earned</td></tr>
+        <tr><td><strong>Session Stamp</strong></td><td>Proto stamp drops from top, stamp-press haptic (mobile)</td><td><span class="ux-chip teal">Teal Ink</span></td><td>Attendance logged</td></tr>
+        <tr><td><strong>CTA Buttons</strong></td><td>Slight scale-up on hover (1.03), 0.15s ease; orange pulse on idle</td><td><span class="ux-chip orange">Proto Orange</span></td><td>Booking / enrolment</td></tr>
+        <tr><td><strong>Progress Bars</strong></td><td>Fill left-to-right, 0.8s ease-in-out on screen entry</td><td><span class="ux-chip teal">Teal → Green gradient</span></td><td>Skill tracker</td></tr>
+        <tr><td><strong>Error States</strong></td><td>Proto shakes head (wiggle 0.3s), subtitle "Let's try again!"</td><td><span class="ux-chip orange">Orange (not red)</span></td><td>Form validation</td></tr>
+        <tr><td><strong>Empty States</strong></td><td>Proto stands with question mark, "No stickers yet — keep going!"</td><td><span class="ux-chip teal">Navy + Teal</span></td><td>Empty collections</td></tr>
+      </tbody>
+    </table>
+    <div class="callout purple">
+      <span class="callout-icon">♿</span>
+      <p class="callout-text"><strong>Accessibility Principle:</strong> All animations must include a "reduce motion" media query alternative — a simple fade replaces any bouncing or spinning. Text contrast must meet WCAG AA (4.5:1 minimum). Touch targets on child-facing screens must be a minimum of 48×48px. Avoid relying solely on colour to communicate status; always pair with an icon or text label.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 8 ════════════════════ -->
+<section class="section-block" id="s8">
+  <div class="section-header">
+    <div class="section-num">08</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Events &amp; Campaigns</p>
+      <h2 class="section-title">Events &amp; Marketing Collateral</h2>
+      <p class="section-lead">Every touchpoint at a Proteus Kids Sports event — from the banner at the entrance to the medal in a child's hand — should feel <strong>cohesive, vibrant, and unmistakably Proto</strong>. Consistency across print and digital builds trust and amplifies brand recall.</p>
+    </div>
+  </div>
+
+  <!-- COLLATERAL -->
+  <div class="type-block">
+    <p class="type-block-title">Core Print &amp; Digital Collateral Suite</p>
+    <div class="collateral-grid">
+      <div class="collateral-card">
+        <div class="collateral-top" style="background:linear-gradient(135deg,#0D1F4E,#1a3570);">
+          <span class="collateral-icon">🚩</span>
+          <div>
+            <div class="collateral-title">Event Banner</div>
+            <div class="collateral-sub">Pull-up &amp; Mesh</div>
+          </div>
+        </div>
+        <div class="collateral-body">
+          Vertical pull-up (850×2000mm): Proto hero pose top-centre, wordmark mid, program details lower third. Mesh banner for outdoor venues (3000×1500mm). Navy base, teal &amp; green accents.
+          <br/><span class="spec-tag">850×2000mm</span><span class="spec-tag">300 DPI</span><span class="spec-tag">CMYK PDF/X-1a</span>
+        </div>
+      </div>
+      <div class="collateral-card">
+        <div class="collateral-top" style="background:linear-gradient(135deg,#00C2A8,#28b556);">
+          <span class="collateral-icon">📄</span>
+          <div>
+            <div class="collateral-title">Program Flyer</div>
+            <div class="collateral-sub">A5 / DL Format</div>
+          </div>
+        </div>
+        <div class="collateral-body">
+          A5 double-sided flyer. Front: Proto hero, headline, key details. Back: program schedule, pricing, QR code to booking page. Available in 6 sport-variant colourways for targeted distribution.
+          <br/><span class="spec-tag">A5 Landscape</span><span class="spec-tag">Gloss 150gsm</span><span class="spec-tag">QR Code</span>
+        </div>
+      </div>
+      <div class="collateral-card">
+        <div class="collateral-top" style="background:linear-gradient(135deg,#7B3FBE,#5e2f94);">
+          <span class="collateral-icon">📢</span>
+          <div>
+            <div class="collateral-title">Social Media Templates</div>
+            <div class="collateral-sub">Instagram · Facebook · Stories</div>
+          </div>
+        </div>
+        <div class="collateral-body">
+          Feed post (1080×1080px), Story (1080×1920px), and Reel cover. Six editable templates in Canva Pro: Program Promo, Achievement Shout-Out, Holiday Camp, Results/Recap, Enrolment CTA, and Team Spotlight.
+          <br/><span class="spec-tag">Canva Pro</span><span class="spec-tag">1080×1080</span><span class="spec-tag">1080×1920</span>
+        </div>
+      </div>
+      <div class="collateral-card">
+        <div class="collateral-top" style="background:linear-gradient(135deg,#FF8C00,#e67a00);">
+          <span class="collateral-icon">🏅</span>
+          <div>
+            <div class="collateral-title">Participation Medals</div>
+            <div class="collateral-sub">Zinc &amp; Enamel</div>
+          </div>
+        </div>
+        <div class="collateral-body">
+          50mm zinc alloy medal. Die-struck Proto "P" on obverse, "Proteus Kids Sports" + event name on reverse. Available in gold, silver, and bronze with soft enamel colour fill. 900mm custom ribbon in brand colours.
+          <br/><span class="spec-tag">50mm Zinc</span><span class="spec-tag">Soft Enamel</span><span class="spec-tag">Custom Ribbon</span>
+        </div>
+      </div>
+      <div class="collateral-card">
+        <div class="collateral-top" style="background:linear-gradient(135deg,#3DD66B,#00C2A8);">
+          <span class="collateral-icon">🏆</span>
+          <div>
+            <div class="collateral-title">Trophies &amp; Shields</div>
+            <div class="collateral-sub">Resin &amp; Acrylic</div>
+          </div>
+        </div>
+        <div class="collateral-body">
+          Resin mini-trophies (120mm tall) with Proto figure on top — Proto Footy, Basketball, Tennis, Cricket, Swim variants. Acrylic shields for team/club awards. Personalised engraving plate for name, date, award.
+          <br/><span class="spec-tag">120mm Resin</span><span class="spec-tag">Acrylic Shield</span><span class="spec-tag">Engraved</span>
+        </div>
+      </div>
+      <div class="collateral-card">
+        <div class="collateral-top" style="background:linear-gradient(135deg,#FFD600,#FF8C00);">
+          <span class="collateral-icon">📸</span>
+          <div>
+            <div class="collateral-title">Photo-Op Standee</div>
+            <div class="collateral-sub">Life-Size Display</div>
+          </div>
+        </div>
+        <div class="collateral-body">
+          Life-size Proto standee (1500mm tall) on corrugated PVC base. Full-colour print, die-cut outline. Photo opportunity prop for events — shareable social content generator. Navy "Proteus Kids Sports" base footer.
+          <br/><span class="spec-tag">1500mm</span><span class="spec-tag">Corflute</span><span class="spec-tag">Die Cut</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CAMPAIGN -->
+  <div class="campaign-block">
+    <div>
+      <div class="campaign-col-title">Campaign Visual Framework</div>
+      <div class="campaign-point">
+        <div class="cp-bullet">1</div>
+        <div class="cp-text"><strong style="color:var(--teal);">Proto as Campaign Hero</strong> — Every campaign leads with Proto in a sport-relevant pose. The mascot anchors all visuals and provides instant brand recognition before any copy is read.</div>
+      </div>
+      <div class="campaign-point">
+        <div class="cp-bullet">2</div>
+        <div class="cp-text"><strong style="color:var(--teal);">Bold Headline First</strong> — Fredoka One headlines in white or Navy, 36pt+. Lead with emotion: "Holiday Sports Fun!" not "Register Now for Term 3."</div>
+      </div>
+      <div class="campaign-point">
+        <div class="cp-bullet">3</div>
+        <div class="cp-text"><strong style="color:var(--teal);">Single CTA Per Piece</strong> — Every collateral item has one clear call to action: a URL, QR code, or phone number. Never compete with multiple CTAs on a single item.</div>
+      </div>
+      <div class="campaign-point">
+        <div class="cp-bullet">4</div>
+        <div class="cp-text"><strong style="color:var(--teal);">Brand Colour Dominance</strong> — Navy must occupy at least 30% of any campaign layout. Accent colours support; they do not lead. Avoid white-dominant layouts — they lose brand identity at distance.</div>
+      </div>
+    </div>
+    <div>
+      <div class="campaign-col-title">Seasonal Campaign Calendar</div>
+      <div class="campaign-point">
+        <div class="cp-bullet" style="background:var(--green);">🌱</div>
+        <div class="cp-text"><strong style="color:var(--green);">Term Start Campaigns</strong> — 3 weeks out: awareness + enrolment. Lead with fresh Proto pose, program overview, early-bird incentive visual.</div>
+      </div>
+      <div class="campaign-point">
+        <div class="cp-bullet" style="background:var(--orange);">☀️</div>
+        <div class="cp-text"><strong style="color:var(--orange);">Holiday Programs</strong> — 6 weeks out: event-specific collateral. Holiday Sports Fun theme with Proto + Shifty the Shapeshifter dual-mascot option.</div>
+      </div>
+      <div class="campaign-point">
+        <div class="cp-bullet" style="background:var(--purple);">🏆</div>
+        <div class="cp-text"><strong style="color:var(--purple);">End-of-Season Ceremony</strong> — Celebration-focused. Trophy, medal, and certificate imagery prominent. Parent-targeted social campaign with child achievement story content.</div>
+      </div>
+      <div class="campaign-point">
+        <div class="cp-bullet" style="background:var(--yellow);">⭐</div>
+        <div class="cp-text"><strong style="color:var(--yellow);">Always-On Engagement</strong> — Weekly achievement shout-outs (with parent permission) on social. Sticker of the Week feature. Proto tip of the week for sport skills.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 9 ════════════════════ -->
+<section class="section-block" id="s9">
+  <div class="section-header">
+    <div class="section-num">09</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Master Reference</p>
+      <h2 class="section-title">Brand Guidelines</h2>
+      <p class="section-lead">These guidelines are the definitive reference for all internal teams, external agencies, franchise partners, and licensed vendors. <strong>Consistent application of these rules ensures the Proteus Kids Sports brand remains instantly recognisable, trustworthy, and joyful</strong> across every single touchpoint.</p>
+    </div>
+  </div>
+
+  <!-- LOGO DO / DONT -->
+  <div class="type-block">
+    <p class="type-block-title">Logo Usage — Do's &amp; Don'ts</p>
+    <div class="logo-rules-grid">
+      <div class="logo-rule-card do-card">
+        <div class="logo-rule-header">
+          <span class="logo-rule-badge">✅ Do</span>
+          <span style="font-weight:800;color:#1a7a3d;font-size:13px;">Correct Usage</span>
+        </div>
+        <ul class="logo-rule-list">
+          <li><span>✦</span> Use the approved full-colour logo on white and light backgrounds</li>
+          <li><span>✦</span> Use the reversed white logo on Navy, dark, and photographic backgrounds</li>
+          <li><span>✦</span> Maintain clear space equal to the cap-height of the "P" on all four sides</li>
+          <li><span>✦</span> Use the simplified mascot-only icon for profile pictures and app icons</li>
+          <li><span>✦</span> Reproduce the logo at 40mm minimum width in print</li>
+          <li><span>✦</span> Use the approved SVG or PDF master files supplied by brand team</li>
+          <li><span>✦</span> Download fresh files from the brand portal for every new project</li>
+        </ul>
+      </div>
+      <div class="logo-rule-card dont-card">
+        <div class="logo-rule-header">
+          <span class="logo-rule-badge">⛔ Don't</span>
+          <span style="font-weight:800;color:#8a4000;font-size:13px;">Prohibited Modifications</span>
+        </div>
+        <ul class="logo-rule-list">
+          <li><span>✦</span> Do not recolour, tint, or alter individual elements of the logo</li>
+          <li><span>✦</span> Do not stretch, compress, or skew the logo in any axis</li>
+          <li><span>✦</span> Do not add drop shadows, outlines, or glows not in the master file</li>
+          <li><span>✦</span> Do not place the logo on a mid-tone background (under 50% lightness)</li>
+          <li><span>✦</span> Do not recreate the logo in a different typeface</li>
+          <li><span>✦</span> Do not combine the Proteus Kids Sports logo with another brand's logo without written approval</li>
+          <li><span>✦</span> Do not use low-resolution raster exports (PNG under 150 DPI for print)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- TONE OF VOICE -->
+  <div class="type-block">
+    <p class="type-block-title">Tone of Voice &amp; Messaging Style</p>
+    <div class="tov-grid">
+      <div class="tov-card">
+        <div class="tov-accent" style="background:var(--teal);"></div>
+        <div class="tov-label">Principle 1</div>
+        <div class="tov-heading">Energetic, Not Exhausting</div>
+        <div class="tov-desc">We bring energy to every word without overwhelming. Punchy sentences. Active verbs. Short paragraphs.</div>
+        <div class="tov-example">"Score goals. Make friends. Repeat."</div>
+      </div>
+      <div class="tov-card">
+        <div class="tov-accent" style="background:var(--green);"></div>
+        <div class="tov-label">Principle 2</div>
+        <div class="tov-heading">Inclusive &amp; Warm</div>
+        <div class="tov-desc">Sport is for everyone. We never use language that excludes, ranks, or favours one type of child over another.</div>
+        <div class="tov-example">"Every step counts. Every child belongs."</div>
+      </div>
+      <div class="tov-card">
+        <div class="tov-accent" style="background:var(--orange);"></div>
+        <div class="tov-label">Principle 3</div>
+        <div class="tov-heading">Encouraging, Not Pressuring</div>
+        <div class="tov-desc">We celebrate effort and growth, never outcomes or rankings. No competitive language in child-facing copy.</div>
+        <div class="tov-example">"Look how far you've come!"</div>
+      </div>
+      <div class="tov-card">
+        <div class="tov-accent" style="background:var(--purple);"></div>
+        <div class="tov-label">Principle 4</div>
+        <div class="tov-heading">Clear &amp; Trustworthy</div>
+        <div class="tov-desc">Parent communications are professional, clear, and concise. No jargon. All the information they need, none they don't.</div>
+        <div class="tov-example">"3 sessions left this term. Here's what to expect."</div>
+      </div>
+    </div>
+
+    <div class="messaging-block">
+      <div class="messaging-title">Approved Brand Messaging Hierarchy</div>
+      <div class="msg-row">
+        <span class="msg-label primary">TAGLINE</span>
+        <span class="msg-text">Play. Learn. Grow. Together. — Use on all primary brand materials, always in this word order.</span>
+      </div>
+      <div class="msg-row">
+        <span class="msg-label primary">MOTTO</span>
+        <span class="msg-text">I Adapt. I Grow. I Can Do Anything! — Proto's motto; use in certificates, stickers, digital rewards, and campaign materials.</span>
+      </div>
+      <div class="msg-row">
+        <span class="msg-label alt">VALUE PROP</span>
+        <span class="msg-text">Multi-sport programs designed to build confidence, skills, and lifelong love of movement in children aged 5–12.</span>
+      </div>
+      <div class="msg-row">
+        <span class="msg-label alt">PARENT CTA</span>
+        <span class="msg-text">Book your child's first session today — the first step to a lifetime of active living.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION EXAMPLES -->
+  <div class="type-block">
+    <p class="type-block-title">Application Examples Summary</p>
+    <table class="ux-table">
+      <thead>
+        <tr><th>Application</th><th>Logo Version</th><th>Background</th><th>Typography</th><th>Mascot</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Website Header</strong></td><td>Full colour + tagline</td><td>Navy or Cloud White</td><td>Fredoka One + Nunito</td><td><span class="ux-chip teal">Optional</span></td></tr>
+        <tr><td><strong>Certificate</strong></td><td>Full colour horizontal</td><td>White + colour border</td><td>Fredoka One headlines</td><td><span class="ux-chip teal">Required</span></td></tr>
+        <tr><td><strong>Merchandise</strong></td><td>Simplified "P" or horizontal</td><td>Navy (primary)</td><td>Embroidery guidelines apply</td><td><span class="ux-chip purple">Context</span></td></tr>
+        <tr><td><strong>Social Media</strong></td><td>Icon only (profile)</td><td>Navy gradient</td><td>Fredoka One overlay</td><td><span class="ux-chip orange">Hero pose</span></td></tr>
+        <tr><td><strong>Email / Digital</strong></td><td>Full colour horizontal</td><td>Cloud White body</td><td>Nunito body, Fredoka H1</td><td><span class="ux-chip teal">Optional</span></td></tr>
+        <tr><td><strong>Signage / Banners</strong></td><td>Reversed white</td><td>Navy dominant</td><td>Fredoka One large</td><td><span class="ux-chip teal">Required</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ════════════════════ SECTION 10 ════════════════════ -->
+<section class="section-block" id="s10">
+  <div class="section-header">
+    <div class="section-num">10</div>
+    <div class="section-meta">
+      <p class="section-eyebrow">Digital Architecture</p>
+      <h2 class="section-title">Full Sitemap &amp; Site Structure</h2>
+      <p class="section-lead">The Proteus Kids Sports website serves three audiences simultaneously — children, parents, and institutional partners. The architecture prioritises <strong>rapid path-to-booking for parents while delivering an engaging, reward-flavoured experience for children</strong>.</p>
+    </div>
+  </div>
+
+  <!-- SITEMAP -->
+  <div class="sitemap-wrapper">
+    <!-- Tier 1: Primary Nav -->
+    <div class="site-tier">
+      <p class="tier-label">Tier 1 — Primary Navigation Pages</p>
+      <div class="tier-pages">
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#0D1F4E,#1a3570);">
+            <span class="page-node-icon">🏠</span>
+            <span class="page-node-name">Home</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>Hero: Proto animation + "Book Now" CTA</li>
+              <li>Value proposition bar (4 icons)</li>
+              <li>Programs overview carousel</li>
+              <li>Social proof: parent testimonials</li>
+              <li>Sticker / reward teaser section</li>
+              <li>News / upcoming events feed</li>
+              <li>Footer CTA: enrolment</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--teal);">🎯 Primary CTA: Book a Trial</div>
+        </div>
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#00C2A8,#28b556);">
+            <span class="page-node-icon">ℹ️</span>
+            <span class="page-node-name">About Proto</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>Brand story &amp; founding mission</li>
+              <li>Proto mascot introduction + animations</li>
+              <li>Core values: Fun First, Growth, Engagement, Achievement</li>
+              <li>Team / coaches overview</li>
+              <li>Media kit download link</li>
+              <li>Partner/franchise inquiry CTA</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--green);color:var(--navy);">📥 CTA: Meet the Team</div>
+        </div>
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#FF8C00,#e67a00);">
+            <span class="page-node-icon">⚽</span>
+            <span class="page-node-name">Programs</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>Sport filter: Football, Basketball, Tennis, Swim, Athletics, Cricket, Multi-Sport</li>
+              <li>Age group filter: 5–7, 8–10, 10–12</li>
+              <li>Program cards: description, schedule, skills covered</li>
+              <li>Holiday program feature block</li>
+              <li>School &amp; club programs separate section</li>
+              <li>Pricing + session structure</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--orange);">📅 CTA: View Schedule &amp; Enrol</div>
+        </div>
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#7B3FBE,#5e2f94);">
+            <span class="page-node-icon">🏆</span>
+            <span class="page-node-name">Achievements</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>Certificate showcase gallery</li>
+              <li>Proto sticker collection viewer (interactive)</li>
+              <li>Achievement milestone timeline explainer</li>
+              <li>Parent testimonial video gallery</li>
+              <li>Badge/rewards system explained</li>
+              <li>Link to Parent Dashboard login</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--purple);">⭐ CTA: Start Your Child's Journey</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Secondary Pages -->
+    <div class="site-tier">
+      <p class="tier-label">Tier 2 — Secondary &amp; Utility Pages</p>
+      <div class="tier-pages">
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#3DD66B,#00C2A8);">
+            <span class="page-node-icon">🛍️</span>
+            <span class="page-node-name">Merch Store</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>Product categories: Apparel, Accessories, Bundles</li>
+              <li>Event-exclusive / limited edition section</li>
+              <li>School &amp; Club bulk order inquiry</li>
+              <li>Product photography on white + brand backgrounds</li>
+              <li>Gift bundles (Birthday, Enrolment Pack)</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--green);color:var(--navy);">🛒 CTA: Shop Now</div>
+        </div>
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#0D1F4E,#7B3FBE);">
+            <span class="page-node-icon">👩‍👧</span>
+            <span class="page-node-name">Parent Dashboard</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>Child profile(s) + progress tracker</li>
+              <li>Session attendance log</li>
+              <li>Certificate download centre</li>
+              <li>Coach notes feed</li>
+              <li>Sticker wallet (digital collectibles)</li>
+              <li>Program booking &amp; renewal</li>
+              <li>Notification preferences</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--purple);">🔐 CTA: Login / Create Account</div>
+        </div>
+        <div class="page-node">
+          <div class="page-node-header" style="background:linear-gradient(135deg,#FFD600,#FF8C00);">
+            <span class="page-node-icon">📞</span>
+            <span class="page-node-name">Contact</span>
+          </div>
+          <div class="page-node-body">
+            <ul>
+              <li>General enquiry form</li>
+              <li>Location / venue selector</li>
+              <li>Franchise / partnership inquiry tab</li>
+              <li>Schools &amp; clubs liaison contact</li>
+              <li>FAQ accordion (top 10 questions)</li>
+              <li>Social media links</li>
+            </ul>
+          </div>
+          <div class="page-cta" style="background:var(--orange);">✉️ CTA: Get in Touch</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION FLOW -->
+  <div class="nav-flow">
+    <div class="nav-flow-title">Recommended Navigation Flow — Parent Conversion Funnel</div>
+    <div class="flow-row">
+      <span class="flow-node primary">Home (Hero CTA)</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Programs Page</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Program Detail</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node cta">Book Trial / Enrol</span>
+    </div>
+    <div class="flow-row">
+      <span class="flow-node primary">Achievements Page</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Sticker / Reward explainer</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Programs Page</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node cta">Enrol</span>
+    </div>
+    <div class="flow-row">
+      <span class="flow-node primary">Social Media Ad</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Landing Page (Program-specific)</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node cta">Book Now</span>
+    </div>
+    <div class="flow-row">
+      <span class="flow-node primary">Existing Parent</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Parent Dashboard Login</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node">Progress Tracker</span>
+      <span class="flow-arrow">→</span>
+      <span class="flow-node cta">Renew / Refer</span>
+    </div>
+  </div>
+
+  <!-- CONTENT BLOCKS -->
+  <div class="type-block">
+    <p class="type-block-title">Content Block Recommendations &amp; Linking Structure</p>
+    <table class="ux-table">
+      <thead>
+        <tr><th>Page</th><th>Key Content Blocks</th><th>Primary CTA</th><th>Internal Links To</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Home</strong></td><td>Hero, Programs Carousel, Testimonials, Rewards Teaser, Events</td><td><span class="ux-chip teal">Book a Trial</span></td><td>Programs, Achievements, Dashboard</td></tr>
+        <tr><td><strong>Programs</strong></td><td>Sport Filters, Program Cards, Schedule, Pricing, FAQs</td><td><span class="ux-chip orange">Enrol Now</span></td><td>Contact, Dashboard, Merch Store</td></tr>
+        <tr><td><strong>Achievements</strong></td><td>Certificate Gallery, Sticker System, Milestone Map, Testimonials</td><td><span class="ux-chip purple">Start Journey</span></td><td>Programs, Dashboard</td></tr>
+        <tr><td><strong>Merch Store</strong></td><td>Product Grid, Bundles, Bulk Order, Gift Sets</td><td><span class="ux-chip teal">Shop Now</span></td><td>Contact (bulk orders), Programs</td></tr>
+        <tr><td><strong>Parent Dashboard</strong></td><td>Progress Tracker, Certificates, Sticker Wallet, Booking, Notes</td><td><span class="ux-chip orange">Book Next Term</span></td><td>Programs, Merch Store, Contact</td></tr>
+        <tr><td><strong>Contact</strong></td><td>Enquiry Form, FAQ, Venue Map, Franchise Tab, Social Links</td><td><span class="ux-chip teal">Send Message</span></td><td>Programs, About</td></tr>
+      </tbody>
+    </table>
+    <div class="callout teal">
+      <span class="callout-icon">🔗</span>
+      <p class="callout-text"><strong>SEO &amp; Linking Strategy:</strong> Each program page should be individually indexed with sport-specific keywords (e.g., "kids football program [city]"). The Achievements page should internally link to every program page. The Parent Dashboard must be behind authenticated login — exclude from search engine indexing via robots.txt. All external links (social media, booking third-party) should open in a new tab to maintain session continuity.</p>
+    </div>
+    <div class="callout orange">
+      <span class="callout-icon">📊</span>
+      <p class="callout-text"><strong>Analytics Priorities:</strong> Track the Home → Programs → Enrolment funnel as the primary conversion path. Instrument the Achievements page sticker viewer for time-on-page (correlates with parent decision confidence). Parent Dashboard monthly active users is the key retention metric. Install event tracking on every "Book Now" and "Download Certificate" click.</p>
+    </div>
+  </div>
+</section>
+
+</div><!-- end .wrapper -->
+
+<!-- FOOTER -->
+<footer class="footer-band">
+  <div>
+    <div class="footer-brand">Proteus <span>Kids</span> Sports</div>
+    <div class="footer-tagline">I Adapt. I Grow. I Can Do Anything.</div>
+  </div>
+  <div>
+    <div style="font-size:13px;font-weight:800;color:rgba(255,255,255,.5);margin-bottom:4px;">Brand Guide Sections 3–10</div>
+    <div class="footer-note">Brand Strategy Document — Confidential · 2025 · Proteus Kids Sports Pty Ltd</div>
+  </div>
+  <div style="display:flex;gap:10px;">
+    <div style="width:10px;height:10px;border-radius:50%;background:#00C2A8;"></div>
+    <div style="width:10px;height:10px;border-radius:50%;background:#3DD66B;"></div>
+    <div style="width:10px;height:10px;border-radius:50%;background:#FF8C00;"></div>
+    <div style="width:10px;height:10px;border-radius:50%;background:#7B3FBE;"></div>
+    <div style="width:10px;height:10px;border-radius:50%;background:#FFD600;"></div>
+  </div>
+</footer>
+
+</body>
+</html>
